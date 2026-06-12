@@ -1,0 +1,33 @@
+.father {
+    display: flex;
+    gap: 20px;
+}
+
+.child {
+    height: calc(100vh - 40px);
+    background-color: red;
+    flex: 1 0 200px;
+    transition: 0.4s;
+    border-radius: 16px;
+    background-image: url("https://eduindex.org/wp-content/uploads/2021/07/1913623.jpg?w=1024");
+    background-position: center;
+    background-size: cover;
+}
+
+.child:hover {
+    flex-grow: 20;
+    transform: rotateZ(360deg);
+    transition: 1s;
+}
+
+.child-2 {
+    background-image: url("https://media.gettyimages.com/id/610259354/photo/young-woman-using-dslr-camera.jpg?s=612x612&w=gi&k=20&c=aHAeTizMtinRP2UrRnYEVb2F1V8UqZ3vJ6e76eNXnvM=");
+}
+
+.child-3 {
+    background-image: url("https://images.squarespace-cdn.com/content/v1/5519ab2ee4b02a4410b6a7c6/1573572780880-TNGN7R4EX4N141SBXP50/beautiful-hands-heart-5390.jpg");
+}
+
+.child-4 {  
+    background-image: url("https://www.pix-star.com/blog/wp-content/uploads/2021/05/digital-photo-frames.jpg");
+}
